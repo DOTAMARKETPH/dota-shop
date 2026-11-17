@@ -894,7 +894,7 @@ const products = [
     rarity: "Mythical",
     price: 25,
     originalPrice: 31,
-    stock: 1,
+    stock: 0,
     image: "./taunt/Taunt Advanced Bladework.png",
     featured: 34
   },
@@ -984,7 +984,7 @@ const products = [
     condition: "Bundled",
     price: 232,
     originalPrice: 290,
-    stock: 1,
+    stock: 0,
     image: "./images/Scorn of the Winged Sentinel.png",
     featured: 28
   },
@@ -1010,7 +1010,7 @@ const products = [
     condition: "Unbundled",
     price: 24,
     originalPrice: 30,
-    stock: 2,
+    stock: 1,
     image: "./images/Patterns of the Pristine.png",
     featured: 21
   },
@@ -1062,7 +1062,7 @@ const products = [
     condition: "Bundled",
     price: 20,
     originalPrice: 25,
-    stock: 3,
+    stock: 2,
     image: "./images/Eye of the Fateweaver.png",
     featured: 22
   },
@@ -1075,7 +1075,7 @@ const products = [
     condition: "Bundled",
     price: 20,
     originalPrice: 25,
-    stock: 3,
+    stock: 2,
     image: "./images/Edge of Extinction.png",
     featured: 21
   },
@@ -1088,7 +1088,7 @@ const products = [
     condition: "Bundled",
     price: 15,
     originalPrice: 20,
-    stock: 1,
+    stock: 0,
     image: "./images/Dark Realm Oracles.png",
     featured: 20
   },
@@ -1361,7 +1361,7 @@ const products = [
     condition: "Bundled",
     price: 15,
     originalPrice: 20,
-    stock: 1,
+    stock: 0,
     image: "./images/Arcane Infestation.png",
     featured: 11
   },
@@ -1387,7 +1387,7 @@ const products = [
     condition: "Bundled",
     price: 120,
     originalPrice: 150,
-    stock: 1,
+    stock: 0,
     image: "./images/Blackshield Protodrone.png",
     featured: 13
   },
@@ -1400,7 +1400,7 @@ const products = [
     condition: "Bundled",
     price: 15,
     originalPrice: 20,
-    stock: 2,
+    stock: 1,
     image: "./images/Bottomfeeder.png",
     featured: 14
   },
