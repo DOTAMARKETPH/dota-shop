@@ -489,7 +489,7 @@ const products = [
     condition: "Bundled",
     hero: "Grimstroke",
     price: 150,
-    stock: 1,
+    stock: 0,
     image: "./cache/Elegy of the Reaper.png",
     featured: 67
   },
@@ -822,7 +822,7 @@ const products = [
     rarity: "Rare",
     price: 115,
     originalPrice: 141,
-    stock: 1,
+    stock: 0,
     image: "./kinetic/Kinetic.png",
     featured: 39
   },
