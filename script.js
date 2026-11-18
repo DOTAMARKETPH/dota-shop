@@ -9,7 +9,7 @@ const products = [
     category: "Couriers/Wards",
     rarity: "Legendary",
     price: 100,
-    stock: 5,
+    stock: 4,
     image: "./couriers/wyvern hatchling.png",
     featured: 121
   },
@@ -618,7 +618,7 @@ const products = [
     category: "Random",
     rarity: "Mythical",
     price: 5,
-    stock: 10,
+    stock: 9,
     image: "./random/Mega-Kills Cave Johnson.png",
     featured: 56
   },
@@ -718,7 +718,7 @@ const products = [
     category: "Cursor Pack",
     rarity: "Mythical",
     price: 5,
-    stock: 5,
+    stock: 4,
     image: "./cursor/Diretide 2020 Cursor Pack.png",
     featured: 46
   },
@@ -1136,7 +1136,7 @@ const products = [
     condition: "Bundled",
     price: 130,
     originalPrice:0,
-    stock: 4,
+    stock: 3,
     image: "./images/Crownfall Creeps Bundle.png",
     featured: 114
   },
