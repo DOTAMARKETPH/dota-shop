@@ -1220,7 +1220,7 @@ const products = [
     rarity: "Immortal",
     price: 50,
     originalPrice: 63,
-    stock: 1,
+    stock: 0,
     image: "./Immortal/Edge of the Lost Order.png",
     featured: 106
   },
