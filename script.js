@@ -1160,7 +1160,7 @@ const products = [
     rarity: "Immortal",
     price: 77,
     originalPrice: 97,
-    stock: 1,
+    stock: 0,
     image: "./Immortal/Moonfall.png",
     featured: 111
   },
