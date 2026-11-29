@@ -1034,8 +1034,8 @@ const products = [
     category: "mix/sets",
     rarity: "Mythical",
     condition: "Bundled",
-    price: 470,
-    originalPrice: 588,
+    price: 500,
+    originalPrice: 620,
     stock: 1,
     image: "./images/Hunger of the Howling Wilds.png",
     featured: 24
