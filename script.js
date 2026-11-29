@@ -1008,8 +1008,8 @@ const products = [
     category: "mix/sets",
     rarity: "Rare",
     condition: "Unbundled",
-    price: 24,
-    originalPrice: 30,
+    price: 25,
+    originalPrice: 33,
     stock: 1,
     image: "./images/Patterns of the Pristine.png",
     featured: 21
@@ -1073,8 +1073,8 @@ const products = [
     category: "mix/sets",
     rarity: "Rare",
     condition: "Bundled",
-    price: 20,
-    originalPrice: 25,
+    price: 25,
+    originalPrice: 30,
     stock: 2,
     image: "./images/Edge of Extinction.png",
     featured: 21
@@ -1448,8 +1448,8 @@ const products = [
   name: "Weather Snow",
   category: "Weather",
   rarity: "Genuine",
-  price: 250,
-  stock: 0,
+  price: 300,
+  stock: 1,
   image: "./images/Snow.png",
   featured: 15
 },
