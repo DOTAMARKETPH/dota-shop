@@ -750,7 +750,7 @@ const products = [
     rarity: "Rare",
     price: 8,
     originalPrice: 10,
-    stock: 1,
+    stock: 0,
     image: "./kinetic/Kinetic.png",
     featured: 45
   },
@@ -882,7 +882,7 @@ const products = [
     rarity: "Mythical",
     price: 5,
     originalPrice: 7,
-    stock: 1,
+    stock: 0,
     image: "./taunt/Taunt Curious Movements Indeed.png",
     featured: 35
   },
