@@ -9,7 +9,7 @@ const products = [
     category: "Couriers/Wards",
     rarity: "Legendary",
     price: 100,
-    stock: 4,
+    stock: 3,
     image: "./couriers/wyvern hatchling.png",
     featured: 121
   },
