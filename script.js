@@ -678,7 +678,7 @@ const products = [
     category: "Cursor Pack",
     rarity: "Mythical",
     price: 5,
-    stock: 5,
+    stock: 4,
     image: "./cursor/Unbroken Stallion Cursor Pack.png",
     featured: 50
   },
@@ -728,7 +728,7 @@ const products = [
     category: "Cursor Pack",
     rarity: "Mythical",
     price: 5,
-    stock: 5,
+    stock: 4,
     image: "./cursor/Steam Chopper Cursor Pack.png",
     featured: 119
   },
@@ -798,7 +798,7 @@ const products = [
     rarity: "Rare",
     price: 8,
     originalPrice: 10,
-    stock: 1,
+    stock: 0,
     image: "./kinetic/Kinetic.png",
     featured: 41
   },
@@ -810,7 +810,7 @@ const products = [
     rarity: "Rare",
     price: 8,
     originalPrice: 10,
-    stock: 1,
+    stock: 0,
     image: "./kinetic/Kinetic.png",
     featured: 40
   },
@@ -1010,7 +1010,7 @@ const products = [
     condition: "Unbundled",
     price: 25,
     originalPrice: 33,
-    stock: 1,
+    stock: 0,
     image: "./images/Patterns of the Pristine.png",
     featured: 21
   },
@@ -1075,7 +1075,7 @@ const products = [
     condition: "Bundled",
     price: 25,
     originalPrice: 30,
-    stock: 2,
+    stock: 0,
     image: "./images/Edge of Extinction.png",
     featured: 21
   },
