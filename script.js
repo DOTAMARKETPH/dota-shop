@@ -608,7 +608,7 @@ const products = [
     category: "Random",
     rarity: "Mythical",
     price: 5,
-    stock: 10,
+    stock: 9,
     image: "./random/bristleback.png",
     featured: 121
   },
@@ -668,7 +668,7 @@ const products = [
     category: "Random",
     rarity: "Mythical",
     price: 10,
-    stock: 10,
+    stock: 8,
     image: "./random/Mega-Kills Kunkka & Tidehunter.png",
     featured: 52
   },
@@ -1124,7 +1124,7 @@ const products = [
     rarity: "Legendary",
     price: 106,
     originalPrice: 133,
-    stock: 1,
+    stock: 0,
     image: "./random/Stoneclaw Scavengers Radiant Towers.png",
     featured: 117
   },
@@ -1326,7 +1326,7 @@ const products = [
     category: "Immortal",
     rarity: "Immortal",
     price: 2,
-    stock: 2,
+    stock: 1,
     image: "./images/cent.png",
     featured: 8
   },
@@ -1400,7 +1400,7 @@ const products = [
     condition: "Bundled",
     price: 15,
     originalPrice: 20,
-    stock: 1,
+    stock: 0,
     image: "./images/Bottomfeeder.png",
     featured: 14
   },
