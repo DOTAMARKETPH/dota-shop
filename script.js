@@ -846,7 +846,7 @@ const products = [
     rarity: "Legendary",
     price: 72,
     originalPrice: 90,
-    stock: 1,
+    stock: 0,
     image: "./taunt/Taunt Skip to the Good Stuff!.png",
     featured: 51
   },
