@@ -1124,7 +1124,7 @@ const products = [
     rarity: "Legendary",
     price: 106,
     originalPrice: 133,
-    stock: 0,
+    stock: 1,
     image: "./random/Stoneclaw Scavengers Radiant Towers.png",
     featured: 117
   },
